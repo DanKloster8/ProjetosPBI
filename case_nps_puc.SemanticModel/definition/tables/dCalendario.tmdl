@@ -1,0 +1,65 @@
+table dCalendario
+	lineageTag: 0e85a3f6-4f62-46b1-a8fb-d95f5541099b
+	dataCategory: Time
+
+	column Date
+		isKey
+		formatString: Short Date
+		lineageTag: e2a86e87-cec1-4975-a535-85b86163b61a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Date]
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Ano
+		formatString: 0
+		lineageTag: a7de8943-fc6d-4b42-a92b-189690956235
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Ano]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês Num'
+		formatString: 0
+		lineageTag: 43da8ab8-5bc4-4755-88ee-34cd133f566a
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mês Num]
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Mês Nome'
+		lineageTag: 82e08a7e-cac5-4715-9fd0-b291e511235d
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mês Nome]
+		sortByColumn: 'Mês Num'
+
+		annotation SummarizationSetBy = Automatic
+
+	column Mês-Ano
+		lineageTag: 6285c834-cc1f-4f52-87ae-e318e3833579
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Mês-Ano]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dCalendario = calculated
+		mode: import
+		source =
+				
+				ADDCOLUMNS(
+				    CALENDAR(DATE(2021, 1, 1), DATE(2026, 12, 31)),
+				    "Ano", YEAR([Date]),
+				    "Mês Num", MONTH([Date]),
+				    "Mês Nome", FORMAT([Date], "mmm", "pt-BR"),
+				    "Mês-Ano", FORMAT([Date], "mm-yyyy")
+				)
+
+	annotation PBI_Id = 27d7a51e10694974a00e208987a53b3d
+

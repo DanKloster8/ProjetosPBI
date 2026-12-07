@@ -1,0 +1,55 @@
+table tbDicionario
+	lineageTag: d8368010-05ca-460a-b27e-e17db37b3dc0
+
+	column Base
+		dataType: string
+		lineageTag: 949fce0a-9c06-49aa-bf62-4309636485bb
+		summarizeBy: none
+		sourceColumn: Base
+
+		annotation SummarizationSetBy = Automatic
+
+	column Campo
+		dataType: string
+		lineageTag: 1031c7e4-6149-4e79-abb4-c8e5c89ca277
+		summarizeBy: none
+		sourceColumn: Campo
+
+		annotation SummarizationSetBy = Automatic
+
+	column Descrição
+		dataType: string
+		lineageTag: bcced4e0-1fb1-4768-b837-e4895dc88f99
+		summarizeBy: none
+		sourceColumn: Descrição
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Tipo esperado'
+		dataType: string
+		lineageTag: 58a758a8-3275-43fc-976b-a07abad23fa7
+		summarizeBy: none
+		sourceColumn: Tipo esperado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Observação
+		dataType: string
+		lineageTag: 36408a15-b543-4d29-bc7b-19a324babb1d
+		summarizeBy: none
+		sourceColumn: Observação
+
+		annotation SummarizationSetBy = Automatic
+
+	partition tbDicionario = m
+		mode: import
+		source =
+				let
+				  Origem = Excel.Workbook(File.Contents("C:\Users\user\Desktop\LFJ\candidaturas\puc\case tecnico_processo\case_técnico.xlsx"), null, true),
+				  #"Navegação 1" = Origem{[Item = "tbDicionario", Kind = "Table"]}[Data],
+				  #"Tipo de coluna alterado" = Table.TransformColumnTypes(#"Navegação 1", {{"Base", type text}, {"Campo", type text}, {"Descrição", type text}, {"Tipo esperado", type text}, {"Observação", type text}})
+				in
+				  #"Tipo de coluna alterado"
+
+	annotation PBI_ResultType = Table
+

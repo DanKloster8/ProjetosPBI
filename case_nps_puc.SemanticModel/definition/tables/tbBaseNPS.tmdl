@@ -1,0 +1,260 @@
+table tbBaseNPS
+	lineageTag: b8ad74ac-c181-4c26-8d24-0a43fb430712
+
+	column ID_resposta
+		dataType: string
+		lineageTag: 6e820766-f36b-43cb-8f59-692430746c91
+		summarizeBy: none
+		sourceColumn: ID_resposta
+
+		annotation SummarizationSetBy = Automatic
+
+	column ID_estudante
+		dataType: string
+		lineageTag: 9f692919-36ae-4ec5-9a02-b286a411e1c8
+		summarizeBy: none
+		sourceColumn: ID_estudante
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nome_estudante
+		dataType: string
+		lineageTag: 637018d1-ab67-46ff-8d0e-8eb8ada5494a
+		summarizeBy: none
+		sourceColumn: Nome_estudante
+
+		annotation SummarizationSetBy = Automatic
+
+	column Curso
+		dataType: string
+		lineageTag: 022a603d-a6d7-4d16-b0f1-2e06968f6178
+		summarizeBy: none
+		sourceColumn: Curso
+
+		annotation SummarizationSetBy = Automatic
+
+	column Escola
+		dataType: string
+		lineageTag: c1e8e546-9778-4640-a393-52f440a148c9
+		summarizeBy: none
+		sourceColumn: Escola
+
+		annotation SummarizationSetBy = Automatic
+
+	column Campus
+		dataType: string
+		lineageTag: 30fda51e-d44e-487e-9d5e-679095dc7140
+		summarizeBy: none
+		sourceColumn: Campus
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data_nascimento
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: e64c8ce3-af85-4d82-b199-9c7b86e7716e
+		summarizeBy: none
+		sourceColumn: Data_nascimento
+
+		variation Variação
+			isDefault
+			relationship: 425c8d58-375c-4b32-92c6-a6512140f049
+			defaultHierarchy: LocalDateTable_23606d30-de15-4320-8340-936a275af99f.'Hierarquia de datas'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Gênero
+		dataType: string
+		lineageTag: 62da52c8-b5e0-45e2-9a42-05afd366be1c
+		summarizeBy: none
+		sourceColumn: Gênero
+
+		annotation SummarizationSetBy = Automatic
+
+	column Turno
+		dataType: string
+		lineageTag: a047046d-2c5f-4878-941a-2269fdd20f06
+		summarizeBy: none
+		sourceColumn: Turno
+
+		annotation SummarizationSetBy = Automatic
+
+	column Período
+		dataType: string
+		lineageTag: 49369e2d-8f8a-4171-a91b-461b0b498802
+		summarizeBy: none
+		sourceColumn: Período
+
+		annotation SummarizationSetBy = Automatic
+
+	column Ano_coleta
+		dataType: int64
+		formatString: 0
+		lineageTag: e9cb4017-09e8-444e-83d8-15321ee8d3a0
+		summarizeBy: sum
+		sourceColumn: Ano_coleta
+
+		annotation SummarizationSetBy = Automatic
+
+	column Nota_NPS
+		dataType: string
+		lineageTag: 6bedbfe9-b0ec-4d82-8f54-6b8ebc5dddfc
+		summarizeBy: none
+		sourceColumn: Nota_NPS
+
+		annotation SummarizationSetBy = Automatic
+
+	column Data_resposta
+		dataType: dateTime
+		formatString: Short Date
+		lineageTag: 6fe4aa59-8c7f-4e6e-8a7f-8d3d30d46234
+		summarizeBy: none
+		sourceColumn: Data_resposta
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Nota_NPS_Valida
+		dataType: int64
+		formatString: 0
+		lineageTag: 22eb4283-d721-4f6d-881d-590fb7425f58
+		summarizeBy: none
+		sourceColumn: Nota_NPS_Valida
+
+		annotation SummarizationSetBy = User
+
+	column Classificação_NPS
+		dataType: string
+		lineageTag: 198cd5f3-f695-4ed7-9520-08551d4b5e46
+		summarizeBy: none
+		sourceColumn: Classificação_NPS
+
+		annotation SummarizationSetBy = Automatic
+
+	column Campus_Tratado
+		dataType: string
+		lineageTag: 761ed83f-6501-407a-92c1-7b7e8484406c
+		summarizeBy: none
+		sourceColumn: Campus_Tratado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Turno_Tratado
+		dataType: string
+		lineageTag: 5815657a-a078-4cca-a45a-303946d7285b
+		summarizeBy: none
+		sourceColumn: Turno_Tratado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Genero_Tratado
+		dataType: string
+		lineageTag: 04adad8b-5ad8-4c70-8a19-2690f439c5bc
+		summarizeBy: none
+		sourceColumn: Genero_Tratado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Período_Tratado
+		dataType: int64
+		formatString: 0
+		lineageTag: e3902307-0c17-4168-8663-b90d10016ef5
+		summarizeBy: sum
+		sourceColumn: Período_Tratado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Curso_Tratado
+		dataType: string
+		lineageTag: 74f64865-c413-447d-ad22-539c0ac43426
+		summarizeBy: none
+		sourceColumn: Curso_Tratado
+
+		annotation SummarizationSetBy = Automatic
+
+	column Escola_Tratada
+		dataType: string
+		lineageTag: 0c7e5b6f-2254-4830-889b-0133d95e33e5
+		summarizeBy: none
+		sourceColumn: Escola_Tratada
+
+		annotation SummarizationSetBy = Automatic
+
+	partition tbBaseNPS = m
+		mode: import
+		source = ```
+				let
+				  Origem = Excel.Workbook(File.Contents("C:\Users\user\Desktop\LFJ\candidaturas\puc\case tecnico_processo\case_técnico.xlsx"), null, true),
+				  #"Navegação 1" = Origem{[Item = "tbBaseNPS", Kind = "Table"]}[Data],
+				  #"Tipo de coluna alterado" = Table.TransformColumnTypes(#"Navegação 1", {{"ID_resposta", type text}, {"ID_estudante", type text}, {"Nome_estudante", type text}, {"Curso", type text}, {"Escola", type text}, {"Campus", type text}, {"Data_nascimento", type date}, {"Gênero", type text}, {"Turno", type text}, {"Ano_coleta", Int64.Type}, {"Data_resposta", type date}}),
+				  #"Texto aparado" = Table.TransformColumns(#"Tipo de coluna alterado", {{"Curso", each Text.Trim(Text.From(_)), type nullable text}, {"Escola", each Text.Trim(Text.From(_)), type nullable text}, {"Campus", each Text.Trim(Text.From(_)), type nullable text}, {"Gênero", each Text.Trim(Text.From(_)), type nullable text}, {"Turno", each Text.Trim(Text.From(_)), type nullable text}, {"Período", each Text.Trim(Text.From(_)), type nullable text}}),
+				  #"Personalização adicionada" = Table.AddColumn(#"Texto aparado", "Nota_NPS_Valida", each let 
+				    raw = Text.Lower(Text.Trim(Text.From([Nota_NPS]))),
+				    num = if raw = "dez" then 10 else try Number.From(Text.Replace(raw, ",", "."), "en-US") otherwise null
+				in
+				    if num <> null and Number.Round(num) = num and num >= 0 and num <= 10 then Int64.From(num) else null),
+				  #"Tipo de coluna alterado 1" = Table.TransformColumnTypes(#"Personalização adicionada", {{"Nota_NPS_Valida", Int64.Type}}),
+				  #"Coluna condicional inserida" = Table.AddColumn(#"Tipo de coluna alterado 1", "Classificação_NPS", each if [Nota_NPS_Valida] = null then "Inválida" else if [Nota_NPS_Valida] <= 6 then "Detrator" else if [Nota_NPS_Valida] <= 8 then "Passivo" else if [Nota_NPS_Valida] = null then "" else "Promotor"),
+				  #"Personalização adicionada 1" = Table.TransformColumnTypes(Table.AddColumn(#"Coluna condicional inserida", "Campus_Tratado", each let cp = Text.Upper([Campus]) in
+				if Text.Contains(cp, "CURITIBA") or cp = "CWB" then "Curitiba"
+				else if Text.Contains(cp, "LONDRINA") or cp = "LON" then "Londrina"
+				else if Text.Contains(cp, "MARING") or cp = "MGA" then "Maringá"
+				else if Text.Contains(cp, "TOLEDO") or cp = "TOL" then "Toledo"
+				else [Campus]), {{"Campus_Tratado", type text}}),
+				  #"Personalização adicionada 2" = Table.TransformColumnTypes(Table.AddColumn(#"Personalização adicionada 1", "Turno_Tratado", each let t = Text.Upper([Turno]), c = Text.Upper([Curso]) in
+				if t = "N" or t = "NOITE" or t = "NOTURNO" or Text.Contains(c, "NOTURNO") then "Noturno"
+				else if t = "M" or t = "MANHÃ" or t = "MANHA" or t = "MATUTINO" then "Matutino"
+				else if t = "INT" or t = "INTEGRAL" then "Integral"
+				else if t = "EAD" or t = "ONLINE" or t = "ON-LINE" or Text.Contains(t, "DISTÂNCIA") or Text.Contains(t, "DISTANCIA") then "EAD"
+				else [Turno]), {{"Turno_Tratado", type text}}),
+				  #"Personalização adicionada 3" = Table.TransformColumnTypes(Table.AddColumn(#"Personalização adicionada 2", "Genero_Tratado", each let g = if [Gênero] = null then "" else Text.Upper([Gênero]) in
+				if g = "M" or g = "MASC" or g = "MASC." or g = "MASCULINO" or g = "HOMEM" then "Masculino"
+				else if g = "F" or g = "FEM" or g = "FEM." or g = "FEMININO" or g = "MULHER" then "Feminino"
+				else if Text.Contains(g, "BIN") or g = "NB" then "Não binário"
+				else if g = "PNI" or Text.Contains(g, "PREFIRO") or Text.Contains(g, "INFORMADO") or g = "" then "Não informado"
+				else [Gênero]), {{"Genero_Tratado", type text}}),
+				  #"Personalização adicionada 4" = Table.TransformColumnTypes(Table.AddColumn(#"Personalização adicionada 3", "Período_Tratado", each try Int64.From(Text.Select(Text.From([Período]), {"0".."9"})) otherwise null), {{"Período_Tratado", Int64.Type}}),
+				  #"Personalização adicionada 5" = Table.TransformColumnTypes(Table.AddColumn(#"Personalização adicionada 4", "Curso_Tratado", each let c = Text.Upper([Curso]) in
+				if Text.StartsWith(c, "ADMINISTRAÇÃO") or c = "ADM" then "Administração"
+				else if Text.StartsWith(c, "ARQUITETURA") or c = "ARQ URB" then "Arquitetura e Urbanismo"
+				else if Text.StartsWith(c, "BIOMED") then "Biomedicina"
+				else if Text.StartsWith(c, "CIÊNCIA DA COMPUTAÇÃO") or c = "CIENCIA DA COMPUTACAO" or c = "CC" then "Ciência da Computação"
+				else if Text.StartsWith(c, "CIÊNCIAS CONTÁBEIS") or c = "CIENCIAS CONTABEIS" or c = "CONTÁBEIS" or c = "CCO" then "Ciências Contábeis"
+				else if Text.StartsWith(c, "CIÊNCIAS ECONÔMICAS") or c = "CIENCIAS ECONOMICAS" or c = "C. ECONÔMICAS" or c = "ECONOMIA" then "Ciências Econômicas"
+				else if Text.StartsWith(c, "CIÊNCIAS SOCIAIS") or c = "CIENCIAS SOCIAIS" or c = "SOCIAIS" or c = "CS" then "Ciências Sociais"
+				else if c = "DESIGN" or c = "DES" then "Design"
+				else if Text.StartsWith(c, "ENFERMAGEM") or c = "ENF" then "Enfermagem"
+				else if Text.Contains(c, "CIVIL") then "Engenharia Civil"
+				else if Text.Contains(c, "ELÉTRICA") or Text.Contains(c, "ELETRICA") then "Engenharia Elétrica"
+				else if Text.Contains(c, "MECÂNICA") or Text.Contains(c, "MECANICA") then "Engenharia Mecânica"
+				else if Text.Contains(c, "PRODUÇÃO") or Text.Contains(c, "PRODUCAO") then "Engenharia de Produção"
+				else if Text.StartsWith(c, "FILOSOFIA") or c = "FIL" then "Filosofia"
+				else if Text.StartsWith(c, "FISIOTERAPIA") or c = "FISIO" then "Fisioterapia"
+				else if Text.StartsWith(c, "GEST") or c = "GC" then "Gestão Comercial"
+				else if Text.StartsWith(c, "HIST") then "História"
+				else if Text.StartsWith(c, "JORNALISMO") or c = "JOR" then "Jornalismo"
+				else if Text.StartsWith(c, "LETRAS") or c = "LET" then "Letras"
+				else if Text.StartsWith(c, "MARKETING") or c = "MKT" then "Marketing"
+				else if Text.StartsWith(c, "MEDICINA") or c = "MED" then "Medicina"
+				else if Text.StartsWith(c, "NUTRI") then "Nutrição"
+				else if Text.StartsWith(c, "PEDAGOGIA") or c = "PED" then "Pedagogia"
+				else if Text.StartsWith(c, "PSICOLOGIA") or c = "PSI" then "Psicologia"
+				else if Text.StartsWith(c, "PUBLICIDADE") or c = "PP" then "Publicidade e Propaganda"
+				else if Text.StartsWith(c, "SISTEMAS") or c = "SI" then "Sistemas de Informação"
+				else [Curso]), {{"Curso_Tratado", type text}}),
+				  #"Personalização adicionada 6" = Table.TransformColumnTypes(Table.AddColumn(#"Personalização adicionada 5", "Escola_Tratada", each let ct = [Curso_Tratado] in
+				if List.Contains({"Administração", "Ciências Contábeis", "Ciências Econômicas", "Gestão Comercial", "Marketing"}, ct) then "Escola de Negócios"
+				else if List.Contains({"Arquitetura e Urbanismo", "Design", "Jornalismo", "Publicidade e Propaganda"}, ct) then "Escola de Belas Artes"
+				else if List.Contains({"Biomedicina", "Enfermagem", "Fisioterapia", "Medicina", "Nutrição", "Psicologia"}, ct) then "Escola de Medicina e Ciências da Vida"
+				else if List.Contains({"Ciência da Computação", "Engenharia Civil", "Engenharia Elétrica", "Engenharia Mecânica", "Engenharia de Produção", "Sistemas de Informação"}, ct) then "Escola Politécnica"
+				else if List.Contains({"Ciências Sociais", "Filosofia", "História", "Letras", "Pedagogia"}, ct) then "Escola de Educação e Humanidades"
+				else [Escola]), {{"Escola_Tratada", type text}})
+				in
+				  #"Personalização adicionada 6"
+				```
+
+	annotation PBI_ResultType = Table
+

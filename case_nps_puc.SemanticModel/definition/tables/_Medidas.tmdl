@@ -1,0 +1,70 @@
+table _Medidas
+	lineageTag: 689c48ad-6d67-4358-bd0f-a2f5ea4747aa
+
+	measure Total_Respostas =
+			
+			CALCULATE(
+			    COUNTROWS(tbBaseNPS),
+			    NOT(ISBLANK(tbBaseNPS[Nota_NPS_Valida]))
+			)
+		formatString: 0
+		lineageTag: 8a89fda2-0c8e-42a7-86cf-3b28ee16c012
+
+	measure %_Promotores =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(tbBaseNPS), tbBaseNPS[Classificação_NPS] = "Promotor"),
+			    [Total_Respostas],
+			    0
+			)
+		formatString: 0%;-0%;0%
+		lineageTag: 79669ab1-c8da-4dba-9057-3b735a113237
+
+	measure %_Detratores =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(tbBaseNPS), tbBaseNPS[Classificação_NPS] = "Detrator"),
+			    [Total_Respostas],
+			    0
+			)
+		formatString: 0%;-0%;0%
+		lineageTag: 3a9592b5-8458-4aed-8cea-11899a847a8d
+
+	measure %_Passivos =
+			
+			DIVIDE(
+			    CALCULATE(COUNTROWS(tbBaseNPS), tbBaseNPS[Classificação_NPS] = "Passivo"),
+			    [Total_Respostas],
+			    0
+			)
+		formatString: 0%;-0%;0%
+		lineageTag: 1c3a896e-6712-4936-b628-f40a310de3e7
+
+	measure NPS_Score = ([%_Promotores] - [%_Detratores])*100
+		formatString: 0.0
+		lineageTag: ae0ec103-26d3-46ff-a313-cb35863c0302
+
+	measure Volume_Comentarios = COUNTA(tbComentarios[ID_comentário])
+		formatString: 0
+		lineageTag: 55d11188-b93c-45de-b159-270501a5c714
+
+	measure Ultima_Atualizacao =
+			
+			FORMAT(NOW(), "DD/MM/YYYY HH:mm")
+		lineageTag: e4fd4783-b76a-4153-8ce0-6a6b7451f440
+
+	column Column
+		formatString: 0
+		lineageTag: 9c554adf-11dd-46a6-ae1f-eebf5881ab81
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Column]
+
+		annotation SummarizationSetBy = User
+
+	partition _Medidas = calculated
+		mode: import
+		source = Row("Column", BLANK())
+
+	annotation PBI_Id = 472ccff9c5f74d4abcd126fd342c7dff
+

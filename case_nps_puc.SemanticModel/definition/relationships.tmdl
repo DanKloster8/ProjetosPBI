@@ -1,0 +1,14 @@
+relationship 425c8d58-375c-4b32-92c6-a6512140f049
+	joinOnDateBehavior: datePartOnly
+	fromColumn: tbBaseNPS.Data_nascimento
+	toColumn: LocalDateTable_23606d30-de15-4320-8340-936a275af99f.Date
+
+relationship AutoDetected_ab56387e-4fe7-4f67-8fe9-f43058afc2af
+	crossFilteringBehavior: bothDirections
+	fromColumn: tbComentarios.ID_resposta
+	toColumn: tbBaseNPS.ID_resposta
+
+relationship 4e0ecd62-8681-15be-d22a-722186f4dc73
+	fromColumn: tbBaseNPS.Data_resposta
+	toColumn: dCalendario.Date
+

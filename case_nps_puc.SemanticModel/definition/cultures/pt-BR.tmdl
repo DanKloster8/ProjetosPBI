@@ -1,0 +1,4105 @@
+cultureInfo pt-BR
+
+	linguisticMetadata =
+			{
+			  "Version": "4.1.0",
+			  "Language": "en-US",
+			  "Entities": {
+			    "tb_base_NP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tb base NP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tbBaseNPS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "NP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "base NP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.ID_resposta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "ID_resposta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID resposta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_resposta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.ID_estudante": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "ID_estudante"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID estudante": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_estudante": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification estudante": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity estudante": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier estudante": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential estudante": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.nome_estudante": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Nome_estudante"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nome estudante": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Nome_estudante": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.curso": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Curso"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curso": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.escola": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Escola"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "escola": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.campus": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Campus"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "campus": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "property": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "estate": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "site": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.data_nascimento": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Data_nascimento"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data nascimento": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Data_nascimento": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information nascimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact nascimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info nascimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic nascimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document nascimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure nascimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record nascimento": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "tb_base_NP.data_nascimento.hierarquia_de_data": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "VariationSource": "Data_nascimento",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "hierarquia de data": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "hierarquia de information": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de fact": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de info": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de statistic": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.762
+			          }
+			        },
+			        {
+			          "hierarquia de document": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de figure": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        },
+			        {
+			          "hierarquia de record": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.739
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.data_nascimento.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "VariationSource": "Data_nascimento",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data nascimento ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information nascimento ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact nascimento ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info nascimento ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic nascimento ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document nascimento ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure nascimento ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record nascimento ano": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.data_nascimento.trimestre": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "VariationSource": "Data_nascimento",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Trimestre"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data nascimento trimestre": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information nascimento trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact nascimento trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info nascimento trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic nascimento trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document nascimento trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure nascimento trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record nascimento trimestre": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.data_nascimento.mê": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "VariationSource": "Data_nascimento",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Mês"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data nascimento mê": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information nascimento mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact nascimento mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info nascimento mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic nascimento mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document nascimento mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure nascimento mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record nascimento mê": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.data_nascimento.dia": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "VariationSource": "Data_nascimento",
+			          "VariationSet": "Variação",
+			          "Hierarchy": "Hierarquia de datas",
+			          "HierarchyLevel": "Dia"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "data nascimento dia": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "information nascimento dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "fact nascimento dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "info nascimento dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "statistic nascimento dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "document nascimento dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "figure nascimento dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "record nascimento dia": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.gênero": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Gênero"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "gênero": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.turno": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Turno"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "turno": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.período": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Período"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "período": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.ano_coleta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Ano_coleta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano coleta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Ano_coleta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.nota_NP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Nota_NPS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nota NP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "notum NP": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "Nota_NPS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "NP": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.data_resposta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Data_resposta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "data resposta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Data_resposta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "date": {
+			            "State": "Generated",
+			            "Weight": 0.7
+			          }
+			        },
+			        {
+			          "information resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "fact resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "info resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "statistic resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "document resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "figure resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "record resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "tb_base_NP.nota_NPS_valida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Nota_NPS_Valida"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "nota NPS valida": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "notum NP valida": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "Nota_NPS_Valida": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.classificação_NP": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Classificação_NPS"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "classificação NP": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Classificação_NPS": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Classif. NPS": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.campus_tratado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Campus_Tratado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "campus tratado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Campus_Tratado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.turno_tratado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Turno_Tratado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "turno tratado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Turno_Tratado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.genero_tratado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Genero_Tratado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "genero tratado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Genero_Tratado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.período_tratado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Período_Tratado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "período tratado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Período_Tratado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.curso_tratado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Curso_Tratado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "curso tratado": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Curso_Tratado": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Curso": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "tb_base_NP.escola_tratada": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbBaseNPS",
+			          "ConceptualProperty": "Escola_Tratada"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "escola tratada": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Escola_Tratada": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_comentario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbComentarios"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tb comentario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tbComentarios": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_comentario.ID_comentário": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbComentarios",
+			          "ConceptualProperty": "ID_comentário"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ID comentário": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_comentário": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification comentário": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity comentário": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier comentário": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential comentário": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "tb_comentario.ID_resposta": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbComentarios",
+			          "ConceptualProperty": "ID_resposta"
+			        }
+			      },
+			      "State": "Generated",
+			      "Visibility": {
+			        "Value": "Hidden"
+			      },
+			      "Terms": [
+			        {
+			          "ID resposta": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "ID_resposta": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "identification resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identity resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "identifier resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.6
+			          }
+			        },
+			        {
+			          "credential resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "tb_comentario.comentário_aberto": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbComentarios",
+			          "ConceptualProperty": "Comentário_aberto"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "comentário aberto": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Comentário_aberto": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "Comentário": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "tb_comentario.tipo_comentario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbComentarios",
+			          "ConceptualProperty": "Tipo_Comentario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo comentario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tipo_Comentario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_comentario.tema_comentario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbComentarios",
+			          "ConceptualProperty": "Tema_Comentario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tema comentario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Tema_Comentario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_dicionario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbDicionario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tb dicionario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "tbDicionario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "tb_dicionario.base": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbDicionario",
+			          "ConceptualProperty": "Base"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "base": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "headquarters": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "center": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "seat": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        },
+			        {
+			          "station": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.452
+			          }
+			        }
+			      ]
+			    },
+			    "tb_dicionario.campo": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbDicionario",
+			          "ConceptualProperty": "Campo"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "campo": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "tb_dicionario.descrição": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbDicionario",
+			          "ConceptualProperty": "Descrição"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "descrição": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "tb_dicionario.tipo_esperado": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbDicionario",
+			          "ConceptualProperty": "Tipo esperado"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "tipo esperado": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "tb_dicionario.observação": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "tbDicionario",
+			          "ConceptualProperty": "Observação"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "observação": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_calendario": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCalendario"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "d calendario": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "dCalendario": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    },
+			    "d_calendario.date": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCalendario",
+			          "ConceptualProperty": "Date"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "date": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "moment": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.736
+			          }
+			        },
+			        {
+			          "period": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.714
+			          }
+			        }
+			      ],
+			      "SemanticType": "Time"
+			    },
+			    "d_calendario.ano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCalendario",
+			          "ConceptualProperty": "Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "ano": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "d_calendario.mês_num": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCalendario",
+			          "ConceptualProperty": "Mês Num"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mês num": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mê num": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "mê number": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.727
+			          }
+			        }
+			      ]
+			    },
+			    "d_calendario.mês_nome": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCalendario",
+			          "ConceptualProperty": "Mês Nome"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mês nome": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mê nome": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        }
+			      ]
+			    },
+			    "d_calendario.mêsano": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "dCalendario",
+			          "ConceptualProperty": "Mês-Ano"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "mês-ano": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "mê-ano": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.78
+			          }
+			        },
+			        {
+			          "mês ano": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "mê ano": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.7566
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "_medida": {
+			            "State": "Generated"
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.column": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Column"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "column": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "pilaster": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pier": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.491
+			          }
+			        },
+			        {
+			          "pillar": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "post": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "support": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "stake": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "pole": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "buttress": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "underpinning": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "contribution": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.466
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.total_respostas": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Total_Respostas"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "total respostas": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Total_Respostas": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "aggregate resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        },
+			        {
+			          "overall resposta": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.582
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.entity__promotores": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "%_Promotores"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "%_promotores": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage _promotore": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct _promotore": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Promotores": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.entity__detratores": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "%_Detratores"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "%_detratores": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage _detratore": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct _detratore": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Detratores": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.entity__passivos": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "%_Passivos"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "%_passivos": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "percentage _passivo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.609
+			          }
+			        },
+			        {
+			          "pct _passivo": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.591
+			          }
+			        },
+			        {
+			          "Passivos": {
+			            "State": "Suggested",
+			            "Source": {
+			              "Type": "External",
+			              "Agent": "PowerBI.VisualColumnRename"
+			            },
+			            "Weight": 0.9
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.NPS_score": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "NPS_Score"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "NPS score": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "NPS_Score": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        },
+			        {
+			          "score": {
+			            "State": "Generated",
+			            "Weight": 0.97
+			          }
+			        },
+			        {
+			          "np notch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "np slash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "np groove": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "np nick": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "np cut": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "np mark": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.485
+			          }
+			        },
+			        {
+			          "notch": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "slash": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "groove": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        },
+			        {
+			          "nick": {
+			            "Type": "Noun",
+			            "State": "Suggested",
+			            "Source": {
+			              "Agent": "Thesaurus"
+			            },
+			            "Weight": 0.476
+			          }
+			        }
+			      ]
+			    },
+			    "entity__medida.volume_comentarios": {
+			      "Definition": {
+			        "Binding": {
+			          "ConceptualEntity": "_Medidas",
+			          "ConceptualProperty": "Volume_Comentarios"
+			        }
+			      },
+			      "State": "Generated",
+			      "Terms": [
+			        {
+			          "volume comentarios": {
+			            "State": "Generated"
+			          }
+			        },
+			        {
+			          "Volume_Comentarios": {
+			            "Type": "Noun",
+			            "State": "Generated",
+			            "Weight": 0.99
+			          }
+			        }
+			      ]
+			    }
+			  },
+			  "Relationships": {
+			    "tb_base_NP_data_nascimento_mê_has_tb_base_NP_data_nascimento_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP.data_nascimento.mê": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.mê"
+			          }
+			        },
+			        "tb_base_NP.data_nascimento.dia": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.mê"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_dias"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.dia"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_have_mê"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.dia"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "dias_are_in_mê"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_data_nascimento_trimestre_has_tb_base_NP_data_nascimento_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP.data_nascimento.trimestre": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.trimestre"
+			          }
+			        },
+			        "tb_base_NP.data_nascimento.mê": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.trimestre"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_mê"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.mê"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_have_trimestres"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.mê"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "mê_are_in_trimestres"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_data_nascimento_ano_has_tb_base_NP_data_nascimento_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP.data_nascimento.ano": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.ano"
+			          }
+			        },
+			        "tb_base_NP.data_nascimento.trimestre": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.ano"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "anos_have_trimestres"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.trimestre"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_have_anos"
+			        },
+			        {
+			          "Preposition": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.trimestre"
+			            },
+			            "Prepositions": [
+			              {
+			                "in": {
+			                  "State": "Generated"
+			                }
+			              }
+			            ],
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "trimestres_are_in_anos"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_data_nascimento_hierarquia_de_data_has_tb_base_NP_data_nascimento_dia": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP.data_nascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			          }
+			        },
+			        "tb_base_NP.data_nascimento.dia": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.dia"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.dia"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_dias"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_data_nascimento_hierarquia_de_data_has_tb_base_NP_data_nascimento_mê": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP.data_nascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			          }
+			        },
+			        "tb_base_NP.data_nascimento.mê": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.mê"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.mê"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_mê"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_data_nascimento_hierarquia_de_data_has_tb_base_NP_data_nascimento_trimestre": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP.data_nascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			          }
+			        },
+			        "tb_base_NP.data_nascimento.trimestre": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.trimestre"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.trimestre"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_trimestres"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_data_nascimento_hierarquia_de_data_has_tb_base_NP_data_nascimento_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP.data_nascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			          }
+			        },
+			        "tb_base_NP.data_nascimento.ano": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "hierarquia_de_data_have_anos"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_data_nascimento_has_hierarquia_de_data": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP.data_nascimento": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento"
+			          }
+			        },
+			        "tb_base_NP.data_nascimento.hierarquia_de_data": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP.data_nascimento"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento.hierarquia_de_data"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "data_nascimentos_have_hierarquia_de_data"
+			        }
+			      ]
+			    },
+			    "tb_comentario_has_tb_base_NP": {
+			      "Binding": {
+			        "ConceptualEntity": "tbComentarios"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_comentario": {
+			          "Target": {
+			            "Entity": "tb_comentario"
+			          }
+			        },
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_comentario"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_comentarios_have_tb_base_NP"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_comentario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_tb_comentarios"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_d_calendario": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "d_calendario": {
+			          "Target": {
+			            "Entity": "d_calendario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "d_calendario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_d_calendarios"
+			        },
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendario"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_calendarios_have_tb_base_NP"
+			        }
+			      ]
+			    },
+			    "tb_comentario_has_entity__medida_volume_comentarios": {
+			      "Binding": {
+			        "ConceptualEntity": "tbComentarios"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_comentario": {
+			          "Target": {
+			            "Entity": "tb_comentario"
+			          }
+			        },
+			        "entity__medida.volume_comentarios": {
+			          "Target": {
+			            "Entity": "entity__medida.volume_comentarios"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_comentario"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.volume_comentarios"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_comentarios_have_volume_comentarios"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_entity__medida_NPS_score": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "entity__medida.NPS_score": {
+			          "Target": {
+			            "Entity": "entity__medida.NPS_score"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.NPS_score"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_NPS_score"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_entity__medida_entity__passivos": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "entity__medida.entity__passivos": {
+			          "Target": {
+			            "Entity": "entity__medida.entity__passivos"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.entity__passivos"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have__passivos"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_entity__medida_entity__detratores": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "entity__medida.entity__detratores": {
+			          "Target": {
+			            "Entity": "entity__medida.entity__detratores"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.entity__detratores"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have__detratores"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_entity__medida_entity__promotores": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "entity__medida.entity__promotores": {
+			          "Target": {
+			            "Entity": "entity__medida.entity__promotores"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.entity__promotores"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have__promotores"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_entity__medida_total_respostas": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "entity__medida.total_respostas": {
+			          "Target": {
+			            "Entity": "entity__medida.total_respostas"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.total_respostas"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_total_respostas"
+			        }
+			      ]
+			    },
+			    "entity__medida_has_column": {
+			      "Binding": {
+			        "ConceptualEntity": "_Medidas"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "entity__medida": {
+			          "Target": {
+			            "Entity": "entity__medida"
+			          }
+			        },
+			        "entity__medida.column": {
+			          "Target": {
+			            "Entity": "entity__medida.column"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "entity__medida"
+			            },
+			            "Object": {
+			              "Role": "entity__medida.column"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "Phrasing_medidas_have_columns"
+			        }
+			      ]
+			    },
+			    "d_calendario_has_mêsano": {
+			      "Binding": {
+			        "ConceptualEntity": "dCalendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendario": {
+			          "Target": {
+			            "Entity": "d_calendario"
+			          }
+			        },
+			        "d_calendario.mêsano": {
+			          "Target": {
+			            "Entity": "d_calendario.mêsano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendario"
+			            },
+			            "Object": {
+			              "Role": "d_calendario.mêsano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_calendarios_have_mêsanos"
+			        }
+			      ]
+			    },
+			    "d_calendario_has_mês_nome": {
+			      "Binding": {
+			        "ConceptualEntity": "dCalendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendario": {
+			          "Target": {
+			            "Entity": "d_calendario"
+			          }
+			        },
+			        "d_calendario.mês_nome": {
+			          "Target": {
+			            "Entity": "d_calendario.mês_nome"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendario"
+			            },
+			            "Object": {
+			              "Role": "d_calendario.mês_nome"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_calendarios_have_mês_nome"
+			        }
+			      ]
+			    },
+			    "d_calendario_has_mês_num": {
+			      "Binding": {
+			        "ConceptualEntity": "dCalendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendario": {
+			          "Target": {
+			            "Entity": "d_calendario"
+			          }
+			        },
+			        "d_calendario.mês_num": {
+			          "Target": {
+			            "Entity": "d_calendario.mês_num"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendario"
+			            },
+			            "Object": {
+			              "Role": "d_calendario.mês_num"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_calendarios_have_mês_nums"
+			        }
+			      ]
+			    },
+			    "d_calendario_has_ano": {
+			      "Binding": {
+			        "ConceptualEntity": "dCalendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendario": {
+			          "Target": {
+			            "Entity": "d_calendario"
+			          }
+			        },
+			        "d_calendario.ano": {
+			          "Target": {
+			            "Entity": "d_calendario.ano"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendario"
+			            },
+			            "Object": {
+			              "Role": "d_calendario.ano"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_calendarios_have_anos"
+			        }
+			      ]
+			    },
+			    "d_calendario_has_date": {
+			      "Binding": {
+			        "ConceptualEntity": "dCalendario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "d_calendario": {
+			          "Target": {
+			            "Entity": "d_calendario"
+			          }
+			        },
+			        "d_calendario.date": {
+			          "Target": {
+			            "Entity": "d_calendario.date"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "d_calendario"
+			            },
+			            "Object": {
+			              "Role": "d_calendario.date"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "d_calendarios_have_dates"
+			        }
+			      ]
+			    },
+			    "tb_dicionario_has_observação": {
+			      "Binding": {
+			        "ConceptualEntity": "tbDicionario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_dicionario": {
+			          "Target": {
+			            "Entity": "tb_dicionario"
+			          }
+			        },
+			        "tb_dicionario.observação": {
+			          "Target": {
+			            "Entity": "tb_dicionario.observação"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_dicionario"
+			            },
+			            "Object": {
+			              "Role": "tb_dicionario.observação"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_dicionarios_have_observaçãos"
+			        }
+			      ]
+			    },
+			    "tb_dicionario_has_tipo_esperado": {
+			      "Binding": {
+			        "ConceptualEntity": "tbDicionario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_dicionario": {
+			          "Target": {
+			            "Entity": "tb_dicionario"
+			          }
+			        },
+			        "tb_dicionario.tipo_esperado": {
+			          "Target": {
+			            "Entity": "tb_dicionario.tipo_esperado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_dicionario"
+			            },
+			            "Object": {
+			              "Role": "tb_dicionario.tipo_esperado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_dicionarios_have_tipo_esperados"
+			        }
+			      ]
+			    },
+			    "tb_dicionario_has_descrição": {
+			      "Binding": {
+			        "ConceptualEntity": "tbDicionario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_dicionario": {
+			          "Target": {
+			            "Entity": "tb_dicionario"
+			          }
+			        },
+			        "tb_dicionario.descrição": {
+			          "Target": {
+			            "Entity": "tb_dicionario.descrição"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_dicionario"
+			            },
+			            "Object": {
+			              "Role": "tb_dicionario.descrição"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_dicionarios_have_descriçãos"
+			        }
+			      ]
+			    },
+			    "tb_dicionario_has_campo": {
+			      "Binding": {
+			        "ConceptualEntity": "tbDicionario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_dicionario": {
+			          "Target": {
+			            "Entity": "tb_dicionario"
+			          }
+			        },
+			        "tb_dicionario.campo": {
+			          "Target": {
+			            "Entity": "tb_dicionario.campo"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_dicionario"
+			            },
+			            "Object": {
+			              "Role": "tb_dicionario.campo"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_dicionarios_have_campo"
+			        }
+			      ]
+			    },
+			    "tb_dicionario_has_base": {
+			      "Binding": {
+			        "ConceptualEntity": "tbDicionario"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_dicionario": {
+			          "Target": {
+			            "Entity": "tb_dicionario"
+			          }
+			        },
+			        "tb_dicionario.base": {
+			          "Target": {
+			            "Entity": "tb_dicionario.base"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_dicionario"
+			            },
+			            "Object": {
+			              "Role": "tb_dicionario.base"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_dicionarios_have_bases"
+			        }
+			      ]
+			    },
+			    "tb_comentario_has_tema_comentario": {
+			      "Binding": {
+			        "ConceptualEntity": "tbComentarios"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_comentario": {
+			          "Target": {
+			            "Entity": "tb_comentario"
+			          }
+			        },
+			        "tb_comentario.tema_comentario": {
+			          "Target": {
+			            "Entity": "tb_comentario.tema_comentario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_comentario"
+			            },
+			            "Object": {
+			              "Role": "tb_comentario.tema_comentario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_comentarios_have_tema_comentarios"
+			        }
+			      ]
+			    },
+			    "tb_comentario_has_tipo_comentario": {
+			      "Binding": {
+			        "ConceptualEntity": "tbComentarios"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_comentario": {
+			          "Target": {
+			            "Entity": "tb_comentario"
+			          }
+			        },
+			        "tb_comentario.tipo_comentario": {
+			          "Target": {
+			            "Entity": "tb_comentario.tipo_comentario"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_comentario"
+			            },
+			            "Object": {
+			              "Role": "tb_comentario.tipo_comentario"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_comentarios_have_tipo_comentarios"
+			        }
+			      ]
+			    },
+			    "tb_comentario_has_comentário_aberto": {
+			      "Binding": {
+			        "ConceptualEntity": "tbComentarios"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_comentario": {
+			          "Target": {
+			            "Entity": "tb_comentario"
+			          }
+			        },
+			        "tb_comentario.comentário_aberto": {
+			          "Target": {
+			            "Entity": "tb_comentario.comentário_aberto"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_comentario"
+			            },
+			            "Object": {
+			              "Role": "tb_comentario.comentário_aberto"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_comentarios_have_comentário_abertos"
+			        }
+			      ]
+			    },
+			    "tb_comentario_has_ID_comentário": {
+			      "Binding": {
+			        "ConceptualEntity": "tbComentarios"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_comentario": {
+			          "Target": {
+			            "Entity": "tb_comentario"
+			          }
+			        },
+			        "tb_comentario.ID_comentário": {
+			          "Target": {
+			            "Entity": "tb_comentario.ID_comentário"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_comentario"
+			            },
+			            "Object": {
+			              "Role": "tb_comentario.ID_comentário"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_comentarios_have_ID_comentários"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_escola_tratada": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.escola_tratada": {
+			          "Target": {
+			            "Entity": "tb_base_NP.escola_tratada"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.escola_tratada"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_escola_tratadas"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_curso_tratado": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.curso_tratado": {
+			          "Target": {
+			            "Entity": "tb_base_NP.curso_tratado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.curso_tratado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_curso_tratados"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_período_tratado": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.período_tratado": {
+			          "Target": {
+			            "Entity": "tb_base_NP.período_tratado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.período_tratado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_período_tratados"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_genero_tratado": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.genero_tratado": {
+			          "Target": {
+			            "Entity": "tb_base_NP.genero_tratado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.genero_tratado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_genero_tratados"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_turno_tratado": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.turno_tratado": {
+			          "Target": {
+			            "Entity": "tb_base_NP.turno_tratado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.turno_tratado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_turno_tratados"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_campus_tratado": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.campus_tratado": {
+			          "Target": {
+			            "Entity": "tb_base_NP.campus_tratado"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.campus_tratado"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_campus_tratados"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_classificação_NP": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.classificação_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP.classificação_NP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.classificação_NP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_classificação_NP"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_nota_NPS_valida": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.nota_NPS_valida": {
+			          "Target": {
+			            "Entity": "tb_base_NP.nota_NPS_valida"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.nota_NPS_valida"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_nota_NPS_validas"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_data_resposta": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.data_resposta": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_resposta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_resposta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_data_respostas"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_nota_NP": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.nota_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP.nota_NP"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.nota_NP"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_nota_NP"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_ano_coleta": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.ano_coleta": {
+			          "Target": {
+			            "Entity": "tb_base_NP.ano_coleta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.ano_coleta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_ano_coletas"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_período": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.período": {
+			          "Target": {
+			            "Entity": "tb_base_NP.período"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.período"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_períodos"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_turno": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.turno": {
+			          "Target": {
+			            "Entity": "tb_base_NP.turno"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.turno"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_turnos"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_gênero": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.gênero": {
+			          "Target": {
+			            "Entity": "tb_base_NP.gênero"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.gênero"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_gêneros"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_data_nascimento": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.data_nascimento": {
+			          "Target": {
+			            "Entity": "tb_base_NP.data_nascimento"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.data_nascimento"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_data_nascimentos"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_campus": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.campus": {
+			          "Target": {
+			            "Entity": "tb_base_NP.campus"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.campus"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_campuses"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_escola": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.escola": {
+			          "Target": {
+			            "Entity": "tb_base_NP.escola"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.escola"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_escolas"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_curso": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.curso": {
+			          "Target": {
+			            "Entity": "tb_base_NP.curso"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.curso"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_cursos"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_nome_estudante": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.nome_estudante": {
+			          "Target": {
+			            "Entity": "tb_base_NP.nome_estudante"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.nome_estudante"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_nome_estudantes"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_ID_estudante": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.ID_estudante": {
+			          "Target": {
+			            "Entity": "tb_base_NP.ID_estudante"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.ID_estudante"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_ID_estudantes"
+			        }
+			      ]
+			    },
+			    "tb_base_NP_has_ID_resposta": {
+			      "Binding": {
+			        "ConceptualEntity": "tbBaseNPS"
+			      },
+			      "State": "Generated",
+			      "Roles": {
+			        "tb_base_NP": {
+			          "Target": {
+			            "Entity": "tb_base_NP"
+			          }
+			        },
+			        "tb_base_NP.ID_resposta": {
+			          "Target": {
+			            "Entity": "tb_base_NP.ID_resposta"
+			          }
+			        }
+			      },
+			      "Phrasings": [
+			        {
+			          "Attribute": {
+			            "Subject": {
+			              "Role": "tb_base_NP"
+			            },
+			            "Object": {
+			              "Role": "tb_base_NP.ID_resposta"
+			            }
+			          },
+			          "State": "Generated",
+			          "Weight": 0.99,
+			          "ID": "tb_base_NP_have_ID_respostas"
+			        }
+			      ]
+			    }
+			  },
+			  "Agents": {
+			    "Internal": {
+			      "Version": "1.1.0"
+			    }
+			  }
+			}
+		contentType: json
+
